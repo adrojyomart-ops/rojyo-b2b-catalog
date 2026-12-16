@@ -1,393 +1,56 @@
-<!doctype html>
-<html lang="en-IN"><head><script>window["_codeletBootstrap_"]=JSON.parse('{"A":"A","B":"20261014-02-f8f07f6","C":{"Abril Fatface":"YACgEZbkUVE,0","Albert Sans":"YAHO2HRfeh4,0","Alfa Slab One":"YACgEYS9sJU,0","Anton":"YACgEcYqQ-A,0","Archivo Black":"YACgEZulLoA,0","Archivo":"YAHO2-t-jNE,0","Arial":"YAGyDvJ_4Ts,0","Baloo 2":"YAHO2IcQUcM,0","Barlow Condensed":"YAFdJljEuFc,0","Barlow":"YAFdJsyuOPM,1","Bebas Neue":"YACgESME5ew,0","Bricolage Grotesque":"YAFyMcdwzpc,0","Canva Sans":"YAFdJjTk5UU,1","Caveat":"YALBs2ploWQ,0","Cinzel":"YACgEeV8bIQ,0","Cormorant Garamond":"YAFdJhX-538,0","Courier New":"YAGzXiGs0_8,0","Courier Prime":"YAD1aFjegN8,0","DM Sans":"YAD1aU3sLnI,0","DM Serif Display":"YAD1aYG82rc,0","Figtree":"YAHO2b-mV7A,0","Forum":"YACgEcnnqB4,0","Fraunces":"YAFdJpU7Kkk,0","Fredoka":"YACgEZml080,0","Georgia":"YAGzXkO0pEM,0","Hanken Grotesk":"YAHO2VB9G0I,0","Helvetica":"YAFcf7zkXN0,0","IBM Plex Mono":"YAFdJkmvhGI,0","IBM Plex Sans":"YAFdJgT0SHI,0","Impact":"YAFcfnjI7Vk,0","Instrument Sans":"YAHO2bKyaSQ,0","Instrument Serif":"YAHFeOnZNEk,0","Inter":"YAFdJvSyp_k,3","Italiana":"YAHO2Toik_w,0","Jacques Francois":"YAHO2a5g66Q,0","JetBrains Mono":"YAFdJksXcAk,0","Josefin Sans":"YAFdJjvw9Ps,0","Karla":"YAHO2V2NSXM,0","Lato":"YAFdJuFCnaw,0","Libre Baskerville":"YACgEUFdPdA,0","Libre Caslon Display":"YAHO2XhLmt0,0","Lobster":"YAD8SnSjSFI,0","Lora":"YACgEXvxf8Q,0","Manrope":"YAHO2b2feC4,0","Merriweather":"YACgEXvHxxs,0","Montserrat":"YAFdtQi73Xs,0","Noto Sans JP":"YAFdJiHXlcI,0","Noto Sans KR":"YAGsojZj-RQ,0","Nunito Sans":"YAFdtQJYB9w,1","Nunito":"YAFdJoNRMmU,1","Oleo Script":"YACgEQQ14jI,0","Oswald":"YACgEQY10lw,0","Outfit":"YAHO2nVlg14,0","Pacifico":"YADLjORQ1u4,0","Playfair Display":"YAFdJhem5V8,1","Plus Jakarta Sans":"YAHO2gdhi18,0","Poppins":"YAFdJjbTu24,1","Press Start 2P":"YAFyGr-8pmQ,0","Public Sans":"YAFdJj8NdaU,1","Quicksand":"YAFdJpYtCxE,1","Raleway":"YAFdJhmxbVQ,1","Roboto Slab":"YAFdJswIKAg,0","Rockwell":"YAFcfyVZnN0,0","Rye":"YACgEdQP21k,0","Sarabun":"YAFdJssSnME,0","Schibsted Grotesk":"YAHO2sWydRk,0","Segoe UI":"YAHNdRD1Klw,0","Source Sans 3":"YAG4lO1Mj10,0","Space Grotesk":"YAHO2sjPCSM,0","Space Mono":"YADW1-vpsoc,0","Spectral":"YAHO2rVUHIM,0","Times New Roman":"YAGzXW3gftg,0","Trebuchet MS":"YAFcfrglpVA,0","Ubuntu":"YACgERDU--Q,0","Verdana":"YAGzXTctYtQ,0","Work Sans":"YAGXhLOKv44,0","Yellowtail":"YACgEYG4kG4,0"}}');</script><script src="/_sdk/05db820ba1544614.telemetry_sdk.js" integrity="sha512-a7JzkQDDcioSXpM61nxTfeRW7PcxWQy5+BrhyeTFmQFsXJ+Gncm0y50u7fTA7qOPegFnRgqCfa0mGUOK1yjDWQ=="></script>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>RojyoMart B2B Catalog Pro+</title>
-  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js"></script>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;display=swap" rel="stylesheet">
-  <style>
-    :root{--paper:#F7F0E6;--ink:#24211E;--orange:#C9572C;--muted:#756F68;--line:#E9DFD3}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:"DM Sans",sans-serif;color:var(--ink);margin:0}
-    button,input,select{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.55}
-    :focus-visible{outline:3px solid #C9572C;outline-offset:3px}
-    [hidden]{display:none!important}
-    .shell{width:100%;max-width:1480px;margin:auto}.soft-shadow{box-shadow:0 10px 32px rgba(76,48,29,.065)}
-    .hero-title{font-family:Fraunces,serif;letter-spacing:-.045em;line-height:1.08}
-    .hero-photo{mask-image:linear-gradient(to bottom,#000 62%,transparent 100%)}
-    .chip.active{background:#24211E!important;color:#fff!important;border-color:#24211E}
-    .card-art{background:radial-gradient(circle at 75% 25%,#fff 0,#f6eee4 45%,#e8d9c7 100%);overflow:hidden}
-    .object-shape{width:43%;height:58%;border-radius:14px 14px 18px 18px;background:linear-gradient(100deg,#d7ba98,#f1ddc6 52%,#c4a47e);box-shadow:16px 20px 23px #77583930,inset -10px 0 18px #7d573924;transform:rotate(-10deg);position:relative;transition:transform .3s}
-    .object-shape:before{content:"";position:absolute;top:-9%;left:16%;width:68%;height:12%;border-radius:5px;background:#ad8e6c}
-    .object-shape:after{content:"";position:absolute;top:32%;left:17%;width:66%;height:32%;border:1px solid #9d8066;background:#f7eee1a8;border-radius:3px}
-    .card-art[data-view="1"] .object-shape{transform:rotate(8deg) scale(.92)}
-    .card-art[data-view="2"] .object-shape{transform:rotate(-2deg) scale(1.08)}
-    .gallery-dot[aria-pressed="true"]{background:#C9572C;width:17px}
-    .quote-panel{position:fixed;z-index:40;right:0;top:0;bottom:0;width:min(100%,430px);transform:translateX(105%);transition:transform .3s ease;box-shadow:-20px 0 55px #24211e22}
-    .quote-panel.open{transform:translateX(0)}.shade{position:fixed;inset:0;background:#24211e88;z-index:39}
-    .notice{position:fixed;z-index:70;left:50%;bottom:82px;transform:translateX(-50%);width:max-content;max-width:calc(100% - 32px);background:#24211E;color:white;border-radius:14px;padding:12px 18px;box-shadow:0 12px 30px #24211e35}
-    .panel-scroll{overflow:auto;min-height:0}.mobile-nav{box-shadow:0 -8px 28px #32221612}
-    @media(min-width:1024px){
-      .quote-panel{position:sticky;top:22px;right:auto;bottom:auto;width:100%;height:calc(100 * min(var(--vh,1vh),1vh) - 44px);max-height:850px;transform:none!important;box-shadow:0 10px 32px rgba(76,48,29,.065)}
-      .quote-panel.desktop-closed{display:none}.shade{display:none!important}.notice{bottom:26px}
-    }
-    @media(prefers-reduced-motion:reduce){,:before,*:after{scroll-behavior:auto!important;transition:none!important}}
-  
-    /* Compact offer ticker that stays visible while the page scrolls */
-    .offer-banner{position:sticky;top:0;z-index:60;display:flex;align-items:center;gap:12px;padding:9px 18px;background:#24211E;color:#fff;font-size:12px;line-height:1.25;overflow:hidden;box-shadow:0 4px 14px rgba(36,33,30,.12);min-height:42px}
-    .offer-badge{background:#C9572C;color:#fff;font-size:9px;letter-spacing:.1em;font-weight:800;padding:5px 8px;border-radius:999px;white-space:nowrap;flex:0 0 auto}
-    .offer-track{display:block;overflow:hidden;min-width:0;flex:1;white-space:nowrap}
-    #live-offer-text{display:inline-block;font-weight:700;white-space:nowrap;min-width:max-content;animation:offerTicker 28s linear infinite;padding-left:100%}
-    .offer-banner:hover #live-offer-text{animation-play-state:paused}
-    @keyframes offerTicker{from{transform:translateX(0)}to{transform:translateX(-100%)}}
-    .live-product-image{width:100%;height:100%;object-fit:contain;padding:12px}
-    .offer-progress{margin-top:10px;border:1px solid #E9DFD3;border-radius:14px;background:#fff;padding:12px;font-size:13px;line-height:1.5;color:#51483F}
-    .offer-progress strong{color:#C9572C}
-    .product-description{font-size:11px;line-height:1.35;color:#756F68;margin-top:5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-    @media(max-width:480px){.offer-banner{padding:8px 10px;font-size:11px;gap:7px;min-height:38px}.offer-badge{font-size:8px;padding:5px 6px}#live-offer-text{animation-duration:24s}}
-    @media(prefers-reduced-motion:reduce){#live-offer-text{animation:none;padding-left:0;white-space:normal}}
-
-  </style>
-  <script src="https://cdn.jsdelivr.net/npm/lucide@0.577.0/dist/umd/lucide.min.js" type="text/javascript"></script>
-  <script src="https://cdn.tailwindcss.com/3.4.17" type="text/javascript"></script>
-  <script src="/_sdk/570d53629f0b998d.data_sdk.js" type="text/javascript" integrity="sha512-JEN39+V+Nvv9ZZOVS8vNk1iA9ErZJHTdgOw9KzPuMiK7m0I+KPEr/wmTnCFIQVsDjCZgJWfGnFi1IQh2Io2qyA=="></script>
-  <script src="/_sdk/0b63fb8940df03d4.editing_sdk.js" type="text/javascript" integrity="sha512-fFkkekAA7XKU9UcNO+7a7lGi1SDVYUdIo1lpZS9YpfVovu1WAj3C/MEr/w8zt6Jwq6OKflaYkwf4eOUpMYGz9A=="></script>
-  <script src="/_sdk/f195026a424c1f85.resizing_sdk.js" type="text/javascript" integrity="sha512-8On4Z+AXh1abEzZJ9Dbn9wOvFg+k1LsAaAzKGQ7LlfgXajZ9xEmZaZ1QVzv0AWhCZtCsEpWSOG9DgLri06TS7A=="></script>
- </head>
- <body data-template-id="__page-root" class="w-full min-h-screen" style="background:#F7F0E6">
-  <div id="live-offer-banner" class="offer-banner" role="status"><span class="offer-badge">LIVE B2B OFFER</span><span class="offer-track"><span id="live-offer-text">Loading latest RojyoMart offers…</span></span></div>
-  <div class="shell w-full pb-24 lg:pb-0">
-   <header class="px-4 sm:px-7 xl:px-10 pt-5 lg:pt-7">
-    <div class="flex items-center justify-between gap-3"><a href="#home" class="flex items-center gap-2.5 no-underline text-inherit" aria-label="RojyoMart home"> <span class="w-10 h-10 rounded-2xl flex items-center justify-center text-white" style="background:#C9572C"><i data-lucide="boxes" class="w-5 h-5"></i></span> <span class="flex flex-col leading-tight"><strong data-template-id="brand-name" class="canva-text tracking-tight" style="font-weight: 800; color: rgb(36, 33, 30); font-style: normal; font-size: 19px;">RojyoMart</strong><small data-template-id="brand-label" class="canva-text tracking-[.13em] uppercase mt-0.5" style="color: rgb(117, 111, 104); font-weight: 400; font-style: normal; font-size: 9px;">B2B WHOLESALE CATALOG</small></span> </a>
-     <nav class="hidden lg:flex items-center gap-7" aria-label="Desktop navigation"><a data-template-id="desktop-home" class="canva-link font-semibold hover:underline" href="#home" style="color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">Home</a> <a data-template-id="desktop-catalog" class="canva-link font-semibold hover:underline" href="#catalog" style="color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">Catalog</a> <button id="desktop-quote" data-template-id="desktop-quote-label" class="canva-button font-semibold flex gap-2 items-center" type="button" style="color: rgb(36, 33, 30);">Quote <span id="desktop-count" class="bg-[#C9572C] text-white rounded-full min-w-6 px-1.5 text-center" aria-label="Items in quote">0</span></button>
-     </nav><button id="sync" type="button" class="rounded-full border border-[#DCCBBC] bg-white px-3.5 py-2.5 flex items-center gap-2 text-sm font-bold shrink-0 hover:border-[#C9572C]"><i data-lucide="refresh-cw" class="w-4 h-4"></i><span data-template-id="sync-label" class="canva-text" style="color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">Sync Now</span></button>
-    </div>
-    <div class="mt-5 lg:mt-7 relative max-w-2xl"><label data-template-id="search-label" for="search" class="canva-text sr-only" style="font-weight: 400; font-style: normal; font-size: 15px;">Search products by name, SKU or description</label> <i data-lucide="search" class="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-[#756F68]" aria-hidden="true"></i> <input id="search" data-template-id="search-input" class="canva-input w-full bg-white rounded-2xl border border-[#E9DFD3] py-3.5 pl-12 pr-4 outline-none focus:border-[#C9572C] soft-shadow" type="search" placeholder="Search name, SKU or description" style="background: rgb(255, 255, 255); color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">
-    </div>
-   </header>
-   <div class="lg:grid lg:grid-cols-[minmax(0,1fr)_340px] xl:grid-cols-[minmax(0,1fr)_380px] gap-7 xl:gap-9 px-4 sm:px-7 xl:px-10 mt-6">
-    <main class="min-w-0">
-     <section id="home" data-template-id="hero" class="canva-banner relative rounded-[28px] overflow-hidden min-h-[310px] md:min-h-[340px] flex items-center" style="background:#EBDCCB">
-      <div class="relative z-10 p-7 sm:p-10 md:p-12 max-w-[560px]"><span data-template-id="hero-eyebrow" class="canva-text text-xs tracking-[.18em] font-bold uppercase" style="color: rgb(154, 74, 46); font-weight: 700; font-style: normal; font-size: 15px;">THE BETTER WAY TO BUY BULK</span>
-       <h1 data-template-id="hero-title" class="canva-text hero-title mt-3 mb-3" style="color: rgb(36, 33, 30); font-weight: 700; font-style: normal; font-size: 42px;">Smart Wholesale Shopping</h1>
-       <p data-template-id="hero-copy" class="canva-text max-w-[330px] leading-relaxed" style="color: rgb(81, 72, 63); font-weight: 400; font-style: normal; font-size: 16px;">Discover products. Get B2B rates. Order with ease.</p><a data-template-id="hero-cta" href="#catalog" class="canva-button inline-flex items-center gap-2 rounded-full px-5 py-3 mt-6 font-bold text-white hover:brightness-90" style="background:#C9572C;color:#FFFFFF">Explore Catalog <i data-lucide="arrow-up-right" class="w-4 h-4"></i></a>
-      </div><img data-template-id="hero-image" loading="lazy" class="canva-image hero-photo absolute right-0 bottom-0 w-[57%] md:w-[46%] h-full object-cover opacity-35 md:opacity-65" style="object-position:center" src="https://images.pexels.com/photos/4483610/pexels-photo-4483610.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1280" alt="Neatly arranged parcels in a warehouse">
-      <div class="absolute inset-0 pointer-events-none" style="background:linear-gradient(90deg,#EBDCCB 20%,transparent 85%)"></div>
-     </section>
-     <section aria-label="Buying benefits" class="grid grid-cols-3 gap-2 sm:gap-3 my-5">
-      <div class="bg-white/75 rounded-2xl p-3 flex flex-col sm:flex-row items-center justify-center gap-1.5 sm:gap-2 text-center sm:text-left">
-       <i data-lucide="badge-indian-rupee" class="w-5 h-5 text-[#C9572C]"></i><span data-template-id="trust-1" class="canva-text text-xs sm:text-sm font-bold" style="color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">Wholesale rates</span>
-      </div>
-      <div class="bg-white/75 rounded-2xl p-3 flex flex-col sm:flex-row items-center justify-center gap-1.5 sm:gap-2 text-center sm:text-left">
-       <i data-lucide="package" class="w-5 h-5 text-[#C9572C]"></i><span data-template-id="trust-2" class="canva-text text-xs sm:text-sm font-bold" style="color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">Bulk buying</span>
-      </div>
-      <div class="bg-white/75 rounded-2xl p-3 flex flex-col sm:flex-row items-center justify-center gap-1.5 sm:gap-2 text-center sm:text-left">
-       <i data-lucide="message-circle" class="w-5 h-5 text-[#C9572C]"></i><span data-template-id="trust-3" class="canva-text text-xs sm:text-sm font-bold" style="color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">WhatsApp support</span>
-      </div>
-     </section>
-     <section id="catalog" class="scroll-mt-6 pt-3">
-      <div class="flex items-end justify-between gap-3">
-       <div>
-        <span data-template-id="catalog-eyebrow" class="canva-text uppercase tracking-[.16em] text-xs font-bold" style="color: rgb(201, 87, 44); font-weight: 400; font-style: normal; font-size: 15px;">EXPLORE THE RANGE</span>
-        <h2 data-template-id="catalog-heading" class="canva-text font-extrabold tracking-tight mt-1" style="color: rgb(36, 33, 30); font-weight: 800; font-style: normal; font-size: 26px;">Wholesale catalog</h2>
-       </div><span id="result-count" class="text-xs text-[#756F68] whitespace-nowrap" aria-live="polite">4 products</span>
-      </div>
-      <div id="categories" class="flex gap-2 overflow-x-auto py-4" aria-label="Product categories"><button data-category="all" aria-pressed="true" data-template-id="category-all" class="canva-button chip active whitespace-nowrap rounded-full border border-[#E9DFD3] px-4 py-2 text-sm font-semibold" style="background: rgb(36, 33, 30); color: rgb(255, 255, 255); font-weight: 400; font-style: normal; font-size: 15px;">All products</button> <button data-category="essentials" aria-pressed="false" data-template-id="category-essentials" class="canva-button chip whitespace-nowrap rounded-full border border-[#E9DFD3] bg-white px-4 py-2 text-sm font-semibold" style="background: rgb(255, 255, 255); color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">Essentials</button> <button data-category="home" aria-pressed="false" data-template-id="category-home" class="canva-button chip whitespace-nowrap rounded-full border border-[#E9DFD3] bg-white px-4 py-2 text-sm font-semibold" style="background: rgb(255, 255, 255); color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">Home</button> <button data-category="accessories" aria-pressed="false" data-template-id="category-accessories" class="canva-button chip whitespace-nowrap rounded-full border border-[#E9DFD3] bg-white px-4 py-2 text-sm font-semibold" style="background: rgb(255, 255, 255); color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">Accessories</button>
-      </div>
-      <div class="flex gap-2 mb-4"><button id="filter-toggle" type="button" aria-expanded="false" aria-controls="filters" class="bg-white border border-[#E9DFD3] rounded-xl px-4 py-2.5 inline-flex items-center gap-2 text-sm font-bold"><i data-lucide="sliders-horizontal" class="w-4 h-4"></i><span data-template-id="filter-label" class="canva-text" style="color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">Filter</span></button> <label data-template-id="sort-label" for="sort" class="canva-text sr-only" style="font-weight: 400; font-style: normal; font-size: 15px;">Sort products</label> <select id="sort" class="bg-white border border-[#E9DFD3] rounded-xl px-3 py-2.5 text-sm font-bold min-w-0" aria-label="Sort products"><option value="featured">Sort: Featured</option><option value="name">Name A–Z</option><option value="reverse">Name Z–A</option></select>
-      </div>
-      <div id="filters" hidden="" class="bg-white rounded-2xl p-4 mb-4 border border-[#E9DFD3]">
-       <h3 data-template-id="filter-heading" class="canva-text font-bold mb-3" style="color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 18px;">Refine catalog</h3>
-       <div class="flex items-center gap-3 mb-3">
-        <input id="stock-only" type="checkbox" class="accent-[#C9572C] w-5 h-5"><label data-template-id="stock-filter-label" for="stock-only" class="canva-text text-sm" style="color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">In-stock only</label>
-       </div>
-       <p data-template-id="stock-filter-note" class="canva-text text-xs mb-4" style="color: rgb(117, 111, 104); font-weight: 400; font-style: normal; font-size: 15px;">Live stock filtering becomes available when product sync is connected.</p>
-       <div class="flex flex-wrap gap-3">
-        <div>
-         <label data-template-id="min-price-label" for="min-price" class="canva-text block text-xs font-semibold mb-1" style="color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">Min price (₹)</label><input id="min-price" type="number" min="0" inputmode="numeric" placeholder="—" class="w-32 border border-[#E9DFD3] rounded-xl p-2.5">
-        </div>
-        <div>
-         <label data-template-id="max-price-label" for="max-price" class="canva-text block text-xs font-semibold mb-1" style="color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">Max price (₹)</label><input id="max-price" type="number" min="0" inputmode="numeric" placeholder="—" class="w-32 border border-[#E9DFD3] rounded-xl p-2.5">
-        </div>
-       </div>
-       <p data-template-id="price-filter-note" class="canva-text text-xs mt-3" style="color: rgb(117, 111, 104); font-weight: 400; font-style: normal; font-size: 15px;">Price filtering becomes available when live prices are connected.</p>
-      </div>
-      <div id="product-grid" class="grid grid-cols-2 md:grid-cols-3 gap-3 sm:gap-5">
-       <article data-template-id="product-card-1" data-key="p1" data-category="essentials" data-search="product name sku-001 essentials everyday supply" class="canva-card product-card bg-white rounded-[22px] p-2.5 sm:p-3 soft-shadow min-w-0" style="background: rgb(255, 255, 255);">
-        <div class="card-art rounded-[17px] aspect-[1.1] flex items-center justify-center relative" data-view="0">
-         <div class="object-shape"></div><span data-template-id="product-tag-1" class="canva-tag absolute left-2 top-2 bg-white/90 rounded-full px-2 py-1 text-[10px] font-bold" style="color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">ESSENTIALS</span>
-        </div>
-        <div class="gallery flex justify-center gap-1.5 py-2" aria-label="Product image views">
-         <button type="button" class="gallery-dot bg-[#C9572C] w-[17px] h-1.5 rounded-full" aria-label="View image 1" aria-pressed="true" data-view="0"></button><button type="button" class="gallery-dot bg-[#D7CEC4] w-1.5 h-1.5 rounded-full" aria-label="View image 2" aria-pressed="false" data-view="1"></button><button type="button" class="gallery-dot bg-[#D7CEC4] w-1.5 h-1.5 rounded-full" aria-label="View image 3" aria-pressed="false" data-view="2"></button>
-        </div>
-        <div class="px-1 pb-1">
-         <h3 data-template-id="product-name-1" class="canva-text font-bold leading-tight" style="color: rgb(36, 33, 30); font-weight: 700; font-style: normal; font-size: 18px;">Product name</h3>
-         <p data-template-id="product-sku-1" class="canva-text text-xs mt-1" style="color: rgb(117, 111, 104); font-weight: 400; font-style: normal; font-size: 15px;">SKU: SKU-001 · Placeholder</p>
-         <div class="mt-3 flex items-end justify-between gap-1">
-          <div>
-           <p data-template-id="price-caption-1" class="canva-text text-[11px]" style="color: rgb(117, 111, 104); font-weight: 400; font-style: normal; font-size: 15px;">Wholesale price</p><strong data-template-id="product-price-1" class="canva-text" style="color: rgb(36, 33, 30); font-weight: 700; font-style: normal; font-size: 19px;">₹—</strong>
-          </div><span data-template-id="product-stock-1" class="canva-text text-[10px] text-right max-w-[75px]" style="color: rgb(117, 111, 104); font-weight: 400; font-style: normal; font-size: 15px;">Check live stock</span>
-         </div>
-         <div class="flex items-center justify-between mt-3 gap-1">
-          <div class="stepper flex items-center border border-[#E9DFD3] rounded-xl">
-           <button type="button" class="minus p-2" aria-label="Decrease quantity"><i data-lucide="minus" class="w-3 h-3"></i></button><output class="qty w-5 text-center text-sm font-bold" aria-label="Quantity">1</output><button type="button" class="plus p-2" aria-label="Increase quantity"><i data-lucide="plus" class="w-3 h-3"></i></button>
-          </div>
-         </div><button type="button" data-template-id="add-button-1" class="canva-button add w-full mt-3 rounded-xl py-2.5 text-white text-xs sm:text-sm font-bold hover:brightness-90" style="background: rgb(201, 87, 44); color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 15px;">Add to Quote</button>
-        </div>
-       </article>
-       <article data-template-id="product-card-2" data-key="p2" data-category="home" data-search="product name 02 sku-002 home household" class="canva-card product-card bg-white rounded-[22px] p-2.5 sm:p-3 soft-shadow min-w-0" style="background: rgb(255, 255, 255);">
-        <div class="card-art rounded-[17px] aspect-[1.1] flex items-center justify-center relative" data-view="0">
-         <div class="object-shape"></div><span data-template-id="product-tag-2" class="canva-tag absolute left-2 top-2 bg-white/90 rounded-full px-2 py-1 text-[10px] font-bold" style="color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">HOME</span>
-        </div>
-        <div class="gallery flex justify-center gap-1.5 py-2" aria-label="Product image views">
-         <button type="button" class="gallery-dot bg-[#C9572C] w-[17px] h-1.5 rounded-full" aria-label="View image 1" aria-pressed="true" data-view="0"></button><button type="button" class="gallery-dot bg-[#D7CEC4] w-1.5 h-1.5 rounded-full" aria-label="View image 2" aria-pressed="false" data-view="1"></button><button type="button" class="gallery-dot bg-[#D7CEC4] w-1.5 h-1.5 rounded-full" aria-label="View image 3" aria-pressed="false" data-view="2"></button>
-        </div>
-        <div class="px-1 pb-1">
-         <h3 data-template-id="product-name-2" class="canva-text font-bold leading-tight" style="color: rgb(36, 33, 30); font-weight: 700; font-style: normal; font-size: 18px;">Product name 02</h3>
-         <p data-template-id="product-sku-2" class="canva-text text-xs mt-1" style="color: rgb(117, 111, 104); font-weight: 400; font-style: normal; font-size: 15px;">SKU: SKU-002 · Placeholder</p>
-         <div class="mt-3 flex items-end justify-between gap-1">
-          <div>
-           <p data-template-id="price-caption-2" class="canva-text text-[11px]" style="color: rgb(117, 111, 104); font-weight: 400; font-style: normal; font-size: 15px;">Wholesale price</p><strong data-template-id="product-price-2" class="canva-text" style="color: rgb(36, 33, 30); font-weight: 700; font-style: normal; font-size: 19px;">₹—</strong>
-          </div><span data-template-id="product-stock-2" class="canva-text text-[10px] text-right max-w-[75px]" style="color: rgb(117, 111, 104); font-weight: 400; font-style: normal; font-size: 15px;">Live stock status</span>
-         </div>
-         <div class="flex items-center justify-between mt-3 gap-1">
-          <div class="stepper flex items-center border border-[#E9DFD3] rounded-xl">
-           <button type="button" class="minus p-2" aria-label="Decrease quantity"><i data-lucide="minus" class="w-3 h-3"></i></button><output class="qty w-5 text-center text-sm font-bold" aria-label="Quantity">1</output><button type="button" class="plus p-2" aria-label="Increase quantity"><i data-lucide="plus" class="w-3 h-3"></i></button>
-          </div>
-         </div><button type="button" data-template-id="add-button-2" class="canva-button add w-full mt-3 rounded-xl py-2.5 text-white text-xs sm:text-sm font-bold hover:brightness-90" style="background: rgb(201, 87, 44); color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 15px;">Add to Quote</button>
-        </div>
-       </article>
-       <article data-template-id="product-card-3" data-key="p3" data-category="accessories" data-search="product name 03 sku-003 accessories supplies" class="canva-card product-card bg-white rounded-[22px] p-2.5 sm:p-3 soft-shadow min-w-0" style="background: rgb(255, 255, 255);">
-        <div class="card-art rounded-[17px] aspect-[1.1] flex items-center justify-center relative" data-view="0">
-         <div class="object-shape"></div><span data-template-id="product-tag-3" class="canva-tag absolute left-2 top-2 bg-white/90 rounded-full px-2 py-1 text-[10px] font-bold" style="color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">ACCESSORIES</span>
-        </div>
-        <div class="gallery flex justify-center gap-1.5 py-2" aria-label="Product image views">
-         <button type="button" class="gallery-dot bg-[#C9572C] w-[17px] h-1.5 rounded-full" aria-label="View image 1" aria-pressed="true" data-view="0"></button><button type="button" class="gallery-dot bg-[#D7CEC4] w-1.5 h-1.5 rounded-full" aria-label="View image 2" aria-pressed="false" data-view="1"></button><button type="button" class="gallery-dot bg-[#D7CEC4] w-1.5 h-1.5 rounded-full" aria-label="View image 3" aria-pressed="false" data-view="2"></button>
-        </div>
-        <div class="px-1 pb-1">
-         <h3 data-template-id="product-name-3" class="canva-text font-bold leading-tight" style="color: rgb(36, 33, 30); font-weight: 700; font-style: normal; font-size: 18px;">Product name 03</h3>
-         <p data-template-id="product-sku-3" class="canva-text text-xs mt-1" style="color: rgb(117, 111, 104); font-weight: 400; font-style: normal; font-size: 15px;">SKU: SKU-003 · Placeholder</p>
-         <div class="mt-3 flex items-end justify-between gap-1">
-          <div>
-           <p data-template-id="price-caption-3" class="canva-text text-[11px]" style="color: rgb(117, 111, 104); font-weight: 400; font-style: normal; font-size: 15px;">Wholesale price</p><strong data-template-id="product-price-3" class="canva-text" style="color: rgb(36, 33, 30); font-weight: 700; font-style: normal; font-size: 19px;">₹—</strong>
-          </div><span data-template-id="product-stock-3" class="canva-text text-[10px] text-right max-w-[75px]" style="color: rgb(117, 111, 104); font-weight: 400; font-style: normal; font-size: 15px;">Check live stock</span>
-         </div>
-         <div class="flex items-center justify-between mt-3 gap-1">
-          <div class="stepper flex items-center border border-[#E9DFD3] rounded-xl">
-           <button type="button" class="minus p-2" aria-label="Decrease quantity"><i data-lucide="minus" class="w-3 h-3"></i></button><output class="qty w-5 text-center text-sm font-bold" aria-label="Quantity">1</output><button type="button" class="plus p-2" aria-label="Increase quantity"><i data-lucide="plus" class="w-3 h-3"></i></button>
-          </div>
-         </div><button type="button" data-template-id="add-button-3" class="canva-button add w-full mt-3 rounded-xl py-2.5 text-white text-xs sm:text-sm font-bold hover:brightness-90" style="background: rgb(201, 87, 44); color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 15px;">Add to Quote</button>
-        </div>
-       </article>
-       <article data-template-id="product-card-4" data-key="p4" data-category="essentials" data-search="product name 04 sku-004 essentials general supply" class="canva-card product-card bg-white rounded-[22px] p-2.5 sm:p-3 soft-shadow min-w-0" style="background: rgb(255, 255, 255);">
-        <div class="card-art rounded-[17px] aspect-[1.1] flex items-center justify-center relative" data-view="0">
-         <div class="object-shape"></div><span data-template-id="product-tag-4" class="canva-tag absolute left-2 top-2 bg-white/90 rounded-full px-2 py-1 text-[10px] font-bold" style="color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">ESSENTIALS</span>
-        </div>
-        <div class="gallery flex justify-center gap-1.5 py-2" aria-label="Product image views">
-         <button type="button" class="gallery-dot bg-[#C9572C] w-[17px] h-1.5 rounded-full" aria-label="View image 1" aria-pressed="true" data-view="0"></button><button type="button" class="gallery-dot bg-[#D7CEC4] w-1.5 h-1.5 rounded-full" aria-label="View image 2" aria-pressed="false" data-view="1"></button><button type="button" class="gallery-dot bg-[#D7CEC4] w-1.5 h-1.5 rounded-full" aria-label="View image 3" aria-pressed="false" data-view="2"></button>
-        </div>
-        <div class="px-1 pb-1">
-         <h3 data-template-id="product-name-4" class="canva-text font-bold leading-tight" style="color: rgb(36, 33, 30); font-weight: 700; font-style: normal; font-size: 18px;">Product name 04</h3>
-         <p data-template-id="product-sku-4" class="canva-text text-xs mt-1" style="color: rgb(117, 111, 104); font-weight: 400; font-style: normal; font-size: 15px;">SKU: SKU-004 · Placeholder</p>
-         <div class="mt-3 flex items-end justify-between gap-1">
-          <div>
-           <p data-template-id="price-caption-4" class="canva-text text-[11px]" style="color: rgb(117, 111, 104); font-weight: 400; font-style: normal; font-size: 15px;">Wholesale price</p><strong data-template-id="product-price-4" class="canva-text" style="color: rgb(36, 33, 30); font-weight: 700; font-style: normal; font-size: 19px;">₹—</strong>
-          </div><span data-template-id="product-stock-4" class="canva-text text-[10px] text-right max-w-[75px]" style="color: rgb(117, 111, 104); font-weight: 400; font-style: normal; font-size: 15px;">Live stock status</span>
-         </div>
-         <div class="flex items-center justify-between mt-3 gap-1">
-          <div class="stepper flex items-center border border-[#E9DFD3] rounded-xl">
-           <button type="button" class="minus p-2" aria-label="Decrease quantity"><i data-lucide="minus" class="w-3 h-3"></i></button><output class="qty w-5 text-center text-sm font-bold" aria-label="Quantity">1</output><button type="button" class="plus p-2" aria-label="Increase quantity"><i data-lucide="plus" class="w-3 h-3"></i></button>
-          </div>
-         </div><button type="button" data-template-id="add-button-4" class="canva-button add w-full mt-3 rounded-xl py-2.5 text-white text-xs sm:text-sm font-bold hover:brightness-90" style="background: rgb(201, 87, 44); color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 15px;">Add to Quote</button>
-        </div>
-       </article>
-      </div>
-      <p id="no-results" hidden="" class="bg-white rounded-2xl p-8 text-center text-[#756F68]">No matching placeholder products. Try another search or category.</p>
-      <p id="catalog-disclaimer" data-template-id="catalog-disclaimer" class="canva-text text-xs mt-5 leading-relaxed" style="color: rgb(117, 111, 104); font-weight: 400; font-style: normal; font-size: 15px;">Product names, wholesale prices and stock are synced from the live RojyoMart catalog. Final availability is confirmed when your quote is reviewed.</p>
-     </section>
-     <footer class="mt-10 py-6 border-t border-[#DFD3C5] flex flex-wrap items-center justify-between gap-3 text-sm"><span data-template-id="footer-brand" class="canva-text font-bold" style="color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">RojyoMart · B2B Wholesale Catalog</span>
-      <div class="flex gap-5">
-       <button id="policy-link" type="button" data-template-id="policy-link-label" class="canva-link underline underline-offset-4" style="color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">Policy</button><button id="contact-link" type="button" data-template-id="contact-link-label" class="canva-link underline underline-offset-4" style="color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">Contact</button>
-      </div>
-     </footer>
-    </main>
-    <aside id="quote-panel" class="quote-panel bg-white lg:rounded-[24px] flex flex-col" aria-label="Quote summary" aria-hidden="true">
-     <div class="p-5 border-b border-[#E9DFD3] flex items-center justify-between">
-      <div>
-       <p data-template-id="quote-eyebrow" class="canva-text uppercase tracking-[.14em] text-xs font-bold" style="color: rgb(201, 87, 44); font-weight: 400; font-style: normal; font-size: 15px;">YOUR SELECTION</p>
-       <h2 data-template-id="quote-title" class="canva-text font-extrabold mt-1" style="color: rgb(36, 33, 30); font-weight: 800; font-style: normal; font-size: 23px;">Your quote</h2>
-      </div><button id="close-quote" type="button" class="rounded-full bg-[#F7F0E6] p-2.5" aria-label="Close quote"><i data-lucide="x" class="w-5 h-5"></i></button>
-     </div>
-     <div class="panel-scroll flex-1 p-5">
-      <div id="quote-empty" class="text-center border border-dashed border-[#DCCBBC] rounded-2xl px-5 py-9">
-       <i data-lucide="shopping-bag" class="w-8 h-8 mx-auto mb-3 text-[#C9572C]"></i>
-       <h3 data-template-id="empty-title" class="canva-text font-bold" style="color: rgb(36, 33, 30); font-weight: 700; font-style: normal; font-size: 18px;">Your quote is empty</h3>
-       <p data-template-id="empty-copy" class="canva-text text-sm mt-2" style="color: rgb(117, 111, 104); font-weight: 400; font-style: normal; font-size: 15px;">Add products from the catalog to start a quote.</p><button id="browse-products" type="button" data-template-id="browse-label" class="canva-button mt-4 text-sm font-bold underline" style="color: rgb(201, 87, 44); font-weight: 400; font-style: normal; font-size: 15px;">Browse products</button>
-      </div>
-      <div id="quote-items" class="space-y-2" aria-live="polite"></div>
-      <div class="mt-5 rounded-2xl p-4" style="background:#F7F0E6">
-       <div class="flex justify-between gap-2">
-        <span data-template-id="subtotal-label" class="canva-text font-semibold" style="color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">Quote subtotal</span><strong data-template-id="subtotal-value" class="canva-text" style="color: rgb(36, 33, 30); font-weight: 700; font-style: normal; font-size: 15px;">₹—</strong>
-       </div>
-       <p data-template-id="moq-label" class="canva-text text-sm mt-2 font-semibold" style="color: rgb(154, 74, 46); font-weight: 400; font-style: normal; font-size: 15px;">Minimum order value: ₹5,000</p>
-       <p id="moq-status" data-template-id="moq-note" class="canva-text text-xs mt-1" style="color: rgb(117, 111, 104); font-weight: 400; font-style: normal; font-size: 15px;">Loading live prices…</p><div id="offer-progress" class="offer-progress">Add products to see your order value and available offers.</div>
-      </div>
-      <form id="buyer-form" class="mt-6 space-y-3">
-       <h3 data-template-id="buyer-title" class="canva-text font-bold" style="color: rgb(36, 33, 30); font-weight: 700; font-style: normal; font-size: 18px;">Buyer details</h3>
-       <div>
-        <label data-template-id="name-label" for="buyer-name" class="canva-text block text-sm font-semibold mb-1" style="color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">Name</label><input id="buyer-name" required="" autocomplete="name" class="w-full rounded-xl border border-[#DFD3C5] px-3 py-2.5" type="text">
-       </div>
-       <div>
-        <label data-template-id="phone-label" for="buyer-phone" class="canva-text block text-sm font-semibold mb-1" style="color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">Phone</label><input id="buyer-phone" required="" autocomplete="tel" inputmode="tel" pattern="[0-9+ ()-]{8,18}" class="w-full rounded-xl border border-[#DFD3C5] px-3 py-2.5" type="tel">
-       </div>
-       <div>
-        <label data-template-id="business-label" for="buyer-business" class="canva-text block text-sm font-semibold mb-1" style="color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">Business</label><input id="buyer-business" required="" autocomplete="organization" class="w-full rounded-xl border border-[#DFD3C5] px-3 py-2.5" type="text">
-       </div><button id="send-whatsapp" data-template-id="whatsapp-cta" type="submit" class="canva-button w-full rounded-xl py-3.5 text-white font-bold flex justify-center items-center gap-2 hover:brightness-90" style="background:#C9572C;color:#FFFFFF"><i data-lucide="message-circle" class="w-5 h-5"></i><span data-template-id="whatsapp-cta-text" class="canva-text" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 15px;">Send Quote on WhatsApp</span></button>
-      </form>
-      <p data-template-id="whatsapp-note" class="canva-text text-xs mt-2 leading-relaxed" style="color: rgb(117, 111, 104); font-weight: 400; font-style: normal; font-size: 15px;">Opens a draft in WhatsApp. Choose your recipient and review before sending; prices are pending.</p>
-      <div class="grid grid-cols-3 gap-2 mt-5"><button type="button" data-export="excel" data-template-id="export-excel" class="canva-button border border-[#DFD3C5] rounded-xl px-1 py-2.5 text-xs font-bold" style="color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">Export Excel</button> <button type="button" data-export="csv" data-template-id="export-csv" class="canva-button border border-[#DFD3C5] rounded-xl px-1 py-2.5 text-xs font-bold" style="color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">Export CSV</button> <button type="button" data-export="pdf" data-template-id="export-pdf" class="canva-button border border-[#DFD3C5] rounded-xl px-1 py-2.5 text-xs font-bold" style="color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">Export PDF</button>
-      </div>
-     </div>
-    </aside>
-   </div>
-  </div>
-  <nav class="mobile-nav fixed bottom-0 inset-x-0 z-30 bg-white border-t border-[#E9DFD3] grid grid-cols-4 lg:hidden" aria-label="Mobile navigation"><a href="#home" class="flex flex-col items-center gap-1 py-2 text-[#C9572C]"><i data-lucide="house" class="w-5 h-5"></i><span data-template-id="nav-home" class="canva-text text-[11px] font-bold" style="color: rgb(201, 87, 44); font-weight: 400; font-style: normal; font-size: 15px;">Home</span></a> <a href="#catalog" class="flex flex-col items-center gap-1 py-2"><i data-lucide="layout-grid" class="w-5 h-5"></i><span data-template-id="nav-categories" class="canva-text text-[11px] font-bold" style="color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">Categories</span></a> <button id="mobile-quote" type="button" class="flex flex-col items-center gap-1 py-2 relative"><span class="relative"><i data-lucide="shopping-bag" class="w-5 h-5"></i><span id="mobile-count" class="absolute -top-2 -right-3 bg-[#C9572C] text-white rounded-full min-w-4 px-1 text-[10px] font-bold">0</span></span><span data-template-id="nav-quote" class="canva-text text-[11px] font-bold" style="color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">Quote</span></button> <button id="mobile-whatsapp" type="button" class="flex flex-col items-center gap-1 py-2"><i data-lucide="message-circle" class="w-5 h-5"></i><span data-template-id="nav-whatsapp" class="canva-text text-[11px] font-bold" style="color: rgb(36, 33, 30); font-weight: 400; font-style: normal; font-size: 15px;">WhatsApp</span></button>
-  </nav>
-  <div id="shade" class="shade" hidden=""></div>
-  <div id="notice" role="status" aria-live="polite" class="notice" hidden=""></div>
-  <div id="info-overlay" hidden="" class="fixed inset-0 z-[60] bg-[#24211e88] p-4 flex items-center justify-center">
-   <section class="bg-white rounded-[24px] p-6 max-w-sm w-full soft-shadow" aria-label="Information">
-    <div class="flex justify-between items-center">
-     <h2 id="info-title" class="font-extrabold text-xl"></h2><button id="info-close" type="button" class="p-2 rounded-full bg-[#F7F0E6]" aria-label="Close information"><i data-lucide="x" class="w-5 h-5"></i></button>
-    </div>
-    <p id="info-copy" class="mt-4 text-sm leading-relaxed text-[#756F68]"></p>
-   </section>
-  </div>
-  <template id="quote-row-template">
-   <div class="quote-row border border-[#E9DFD3] rounded-xl p-3 flex items-center gap-3">
-    <div class="w-12 h-12 rounded-lg shrink-0 bg-[#EBDCCB] flex items-center justify-center">
-     <i data-lucide="package" class="w-5 h-5 text-[#9A4A2E]"></i>
-    </div>
-    <div class="min-w-0 flex-1">
-     <div class="row-name text-sm font-bold truncate"></div>
-     <div class="row-meta text-xs text-[#756F68]"></div>
-    </div><button type="button" class="remove-row p-2 text-[#9A4A2E]" aria-label="Remove item"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
-   </div>
-  </template>
-  <script>
-(() => {
-  const $ = s => document.querySelector(s);
-  const API_BASE = 'https://script.google.com/macros/s/AKfycbwUGLtAezSNaFW6-5HgCQ9aBGtZx3hU8EMQTKJR_Gp9PddJd-giaVM4GCmfSfKKzN8/exec?action=list';
-  const OFFER_API = 'https://script.google.com/macros/s/AKfycbw0w0URSFEBHvfJEIBDz7vM7oCs8wSfXo7BQSgniJTE9UG_OYTVUsiz8rCcf8OWIg/exec';
-  const MOQ = 5000;
-  let RAW = [], quote = new Map(), category = 'all', noticeTimer, offerText = '', offerTiers = [];
-  const fmt = n => new Intl.NumberFormat('en-IN',{maximumFractionDigits:2}).format(Number(n)||0);
-  const num = v => Number(String(v ?? '').replace(/[^0-9.-]/g,'')) || 0;
-  const esc = s => String(s ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  function notify(message){const el=$('#notice');el.textContent=message;el.hidden=false;clearTimeout(noticeTimer);noticeTimer=setTimeout(()=>el.hidden=true,4600)}
-  function getName(r){return String(r.Name||r.name||r.ProductName||r['Product Name']||'Unnamed product').trim()}
-  function getSku(r){return String(r.SKU||r.Sku||r.sku||r.Code||'').trim()}
-  function getPrice(r){return num(r.Price ?? r.price ?? r['Wholesale Price'] ?? r['B2B Price'])}
-  function getStock(r){return num(r.Qty ?? r.Stock ?? r.stock ?? r.Quantity ?? r['Available Qty'])}
-  function getImage(r){return String(r.ImageURL||r.ImageUrl||r.Image||r.image||r['Image URL']||'').trim()}
-  function getCategory(r){return String(r.Category||r.category||'General').trim()||'General'}
-  function getDescription(r){return String(r.Description||r.description||'').trim()}
-  function parseTiers(text){
-    const tiers=[];
-    String(text||'').split(/[\n;|]+/).forEach(line=>{
-      const amount=line.match(/(?:₹|rs\.?\s*|inr\s*)([\d,]+(?:\.\d+)?)/i);
-      const discount=line.match(/([\d.]+)\s*%\s*(?:off|discount)?/i);
-      const fixed=line.match(/(?:₹|rs\.?\s*|inr\s*)([\d,]+)\s*(?:off|discount)/i);
-      if(amount && (discount||fixed)) tiers.push({min:num(amount[1]),label:line.trim(),discountPct:discount?num(discount[1]):0,discountFixed:fixed?num(fixed[1]):0});
-    });
-    return tiers.sort((a,b)=>a.min-b.min);
-  }
-  async function loadOffer(){
-    try{
-      const res=await fetch(OFFER_API,{cache:'no-store'}); if(!res.ok) throw new Error('Offer feed unavailable');
-      const data=await res.json(); offerText=String(data.offer||data.message||data.text||'').trim(); offerTiers=parseTiers(offerText);
-      $('#live-offer-text').textContent=offerText||'Ask our team about current B2B offers when sending your quote.';
-    }catch(e){$('#live-offer-text').textContent='Bulk buyers: add products to your quote and ask our team for current offers.'}
-    updateQuoteTotals();
-  }
-  function makeCategories(){
-    const host=$('#categories'); host.innerHTML='';
-    const cats=['all',...new Set(RAW.map(getCategory))];
-    cats.forEach((c,i)=>{const b=document.createElement('button');b.type='button';b.dataset.category=c;b.setAttribute('aria-pressed',String(i===0));b.className='chip whitespace-nowrap rounded-full border border-[#E9DFD3] px-4 py-2 text-sm font-semibold '+(i===0?'active':'bg-white');b.textContent=i===0?'All products':c;host.appendChild(b)});
-  }
-  function renderCards(){
-    const grid=$('#product-grid'); const template=grid.querySelector('.product-card');
-    if(!template)return;
-    const prototype=template.cloneNode(true); grid.innerHTML='';
-    RAW.forEach((r,i)=>{
-      const card=prototype.cloneNode(true), key=getSku(r)||('item-'+i), name=getName(r), price=getPrice(r), stock=getStock(r), img=getImage(r), cat=getCategory(r), desc=getDescription(r);
-      card.dataset.key=key; card.dataset.category=cat; card.dataset.search=[name,key,desc,cat].join(' ').toLowerCase(); card.hidden=false;
-      const nameEl=card.querySelector('[data-template-id^="product-name"]'); if(nameEl)nameEl.textContent=name;
-      const skuEl=card.querySelector('[data-template-id^="product-sku"]'); if(skuEl)skuEl.textContent='SKU: '+(key||'N/A');
-      const priceEl=card.querySelector('[data-template-id^="product-price"]'); if(priceEl)priceEl.textContent='₹'+fmt(price);
-      const stockEl=card.querySelector('[data-template-id^="product-stock"]'); if(stockEl){stockEl.textContent=stock>0?`${fmt(stock)} in stock`:'Stock to confirm';stockEl.style.color=stock>0?'#287548':'#756F68'}
-      const tag=card.querySelector('[data-template-id^="product-tag"]'); if(tag)tag.textContent=cat.toUpperCase();
-      const art=card.querySelector('.card-art'); if(art){art.innerHTML=img?`<img class="live-product-image" loading="lazy" src="${esc(img)}" alt="${esc(name)}" onerror="this.style.display='none'">`:'<div class="object-shape"></div>';art.setAttribute('aria-label',name)}
-      const gallery=card.querySelector('.gallery'); if(gallery)gallery.hidden=true;
-      let description=card.querySelector('.product-description'); if(!description){description=document.createElement('p');description.className='product-description';const px=card.querySelector('.px-1');if(px)px.insertBefore(description,px.children[1]||null)} description.textContent=desc;
-      card.querySelector('.qty').textContent='1';
-      card.querySelector('.minus').onclick=()=>{const q=card.querySelector('.qty');q.textContent=Math.max(1,num(q.textContent)-1)};
-      card.querySelector('.plus').onclick=()=>{const q=card.querySelector('.qty');q.textContent=Math.min(999,num(q.textContent)+1)};
-      card.querySelector('.add').onclick=()=>{const qty=num(card.querySelector('.qty').textContent);const hadItem=quote.has(key);const uniqueBefore=quote.size;quote.set(key,Math.min(999,(quote.get(key)||0)+qty));updateQuote();notify('Added to your quote.');if(!hadItem&&uniqueBefore===1){setQuote(true);notify('2 products selected — quote opened automatically.')}};
-      grid.appendChild(card);
-    });
-    $('#catalog-disclaimer').textContent='Live product details and prices are synced from the RojyoMart catalog. Stock and final rates are subject to confirmation.';
-    renderCatalog();
-  }
-  function renderCatalog(){
-    const query=$('#search').value.trim().toLowerCase(), min=$('#min-price').value===''?null:num($('#min-price').value), max=$('#max-price').value===''?null:num($('#max-price').value), stockOnly=$('#stock-only').checked;
-    let cards=[...document.querySelectorAll('.product-card')];
-    let visible=cards.filter(c=>{const r=RAW.find(x=>(getSku(x)||'')===c.dataset.key);if(!r)return false;const p=getPrice(r);return (category==='all'||getCategory(r)===category)&&c.dataset.search.includes(query)&&(min===null||p>=min)&&(max===null||p<=max)&&(!stockOnly||getStock(r)>0)});
-    if($('#sort').value==='name')visible.sort((a,b)=>a.querySelector('h3').textContent.localeCompare(b.querySelector('h3').textContent));
-    if($('#sort').value==='reverse')visible.sort((a,b)=>b.querySelector('h3').textContent.localeCompare(a.querySelector('h3').textContent));
-    cards.forEach(c=>c.hidden=!visible.includes(c)); visible.forEach(c=>$('#product-grid').appendChild(c));
-    $('#result-count').textContent=`${visible.length} product${visible.length===1?'':'s'}`;$('#no-results').hidden=visible.length!==0;
-  }
-  function updateQuoteTotals(){
-    let subtotal=0,count=0;quote.forEach((qty,key)=>{const r=RAW.find(x=>(getSku(x)||'')===key);if(r){subtotal+=getPrice(r)*qty;count+=qty}});
-    $('[data-template-id="subtotal-value"]').textContent='₹'+fmt(subtotal);
-    $('#moq-status').textContent=subtotal>=MOQ?'MOQ reached — you can send this quote.':`Add ₹${fmt(Math.max(0,MOQ-subtotal))} more to reach the ₹${fmt(MOQ)} minimum order.`;
-    let next=offerTiers.find(t=>t.min>subtotal);
-    let progress='';
-    if(!quote.size) progress='Add products to see your order value and available offers.';
-    else if(next) progress=`<strong>Offer target:</strong> Add ₹${fmt(Math.max(0,next.min-subtotal))} more to reach ₹${fmt(next.min)}. <span>${esc(next.label)}</span>`;
-    else if(offerTiers.length) progress='You have reached the highest listed offer tier. Confirm eligibility with our team.';
-    else progress=offerText?`<strong>Current offer:</strong> ${esc(offerText)}<br>Ask the team to confirm the next discount slab for your bill value.`:'Current offer slabs are being confirmed. Ask our team when sending your quote.';
-    $('#offer-progress').innerHTML=progress;
-    $('#mobile-count').textContent=count;$('#desktop-count').textContent=count;
-  }
-  function updateQuote(){
-    const host=$('#quote-items');host.innerHTML='';let subtotal=0;
-    quote.forEach((qty,key)=>{const r=RAW.find(x=>(getSku(x)||'')===key);if(!r)return;const price=getPrice(r),line=price*qty;subtotal+=line;
-      const row=document.createElement('div');row.className='quote-row border border-[#E9DFD3] rounded-xl p-3 flex items-center gap-3';row.innerHTML=`<div class="w-12 h-12 rounded-lg shrink-0 bg-[#EBDCCB] flex items-center justify-center"><i data-lucide="package" class="w-5 h-5 text-[#9A4A2E]"></i></div><div class="min-w-0 flex-1"><div class="text-sm font-bold">${esc(getName(r))}</div><div class="text-xs text-[#756F68]">${esc(key)} · Qty ${qty} · ₹${fmt(price)} each</div><div class="text-sm font-bold mt-1">₹${fmt(line)}</div></div><button type="button" class="p-2 text-[#9A4A2E]" aria-label="Remove item"><i data-lucide="trash-2" class="w-4 h-4"></i></button>`;
-      row.querySelector('button').onclick=()=>{quote.delete(key);updateQuote();notify('Item removed from quote.')};host.appendChild(row);
-    });
-    $('#quote-empty').hidden=quote.size>0;updateQuoteTotals();if(window.lucide)lucide.createIcons();
-  }
-  function setQuote(open){const panel=$('#quote-panel');panel.classList.toggle('open',open);panel.classList.toggle('desktop-closed',!open);panel.setAttribute('aria-hidden',String(!open));$('#shade').hidden=!open;if(open&&innerWidth<1024)$('#close-quote').focus()}
-  async function syncNow(){
-    $('#sync').disabled=true;const label=$('#sync').querySelector('span');if(label)label.textContent='Syncing…';
-    try{const res=await fetch(API_BASE,{cache:'no-store'});if(!res.ok)throw new Error('Catalog feed returned '+res.status);const data=await res.json();const rows=Array.isArray(data)?data:(data.data||data.products||data.rows||[]);if(!Array.isArray(rows)||!rows.length)throw new Error('No products returned by live feed');RAW=rows;makeCategories();renderCards();updateQuote();notify(`Catalog synced: ${RAW.length} products loaded.`)}
-    catch(e){console.error(e);notify('Live sync failed. Please check the Google Sheets feed connection.');if(!RAW.length){$('#result-count').textContent='Catalog connection unavailable';$('#no-results').hidden=false;$('#no-results').textContent='Unable to load live products. Please try Sync again.'}}
-    finally{$('#sync').disabled=false;if(label)label.textContent='Sync now'}
-  }
-  $('#search').addEventListener('input',renderCatalog);$('#sort').addEventListener('change',renderCatalog);
-  $('#categories').addEventListener('click',e=>{const chip=e.target.closest('[data-category]');if(!chip)return;category=chip.dataset.category;$('#categories').querySelectorAll('[data-category]').forEach(el=>{el.classList.toggle('active',el===chip);el.setAttribute('aria-pressed',String(el===chip))});renderCatalog()});
-  $('#filter-toggle').addEventListener('click',()=>{const el=$('#filters');el.hidden=!el.hidden;$('#filter-toggle').setAttribute('aria-expanded',String(!el.hidden))});
-  $('#stock-only').addEventListener('change',renderCatalog);['#min-price','#max-price'].forEach(id=>$(id).addEventListener('input',renderCatalog));
-  $('#sync').addEventListener('click',syncNow);$('#mobile-quote').addEventListener('click',()=>setQuote(true));$('#desktop-quote').addEventListener('click',()=>setQuote(true));$('#mobile-whatsapp').addEventListener('click',()=>{setQuote(true);notify('Add items and buyer details to prepare a WhatsApp quote.')});$('#close-quote').addEventListener('click',()=>setQuote(false));$('#shade').addEventListener('click',()=>setQuote(false));$('#browse-products').addEventListener('click',()=>{setQuote(false);$('#catalog').scrollIntoView({behavior:'smooth'})});document.addEventListener('keydown',e=>{if(e.key==='Escape'){setQuote(false);$('#info-overlay').hidden=true}});
-  $('#buyer-form').addEventListener('submit',e=>{e.preventDefault();if(!quote.size){notify('Add a product before preparing a WhatsApp quote.');return}const name=$('#buyer-name').value.trim(),phone=$('#buyer-phone').value.trim(),business=$('#buyer-business').value.trim();if(!name||!phone||!business){notify('Complete your name, phone and business details.');return}let subtotal=0;const lines=[...quote].map(([key,qty])=>{const r=RAW.find(x=>(getSku(x)||'')===key);if(!r)return '';const line=getPrice(r)*qty;subtotal+=line;return `- ${getName(r)} (${key}) x ${qty} @ ₹${fmt(getPrice(r))} = ₹${fmt(line)}`}).filter(Boolean);const offerTip=$('#offer-progress').innerText;const message=`RojyoMart B2B Quote Request\nBuyer: ${name}\nPhone: ${phone}\nBusiness: ${business}\n\n${lines.join('\n')}\n\nSubtotal: ₹${fmt(subtotal)}\nMinimum order value: ₹${fmt(MOQ)}\n${offerTip}\nPlease confirm final stock, shipping and offer eligibility.`;window.open('https://api.whatsapp.com/send?text='+encodeURIComponent(message),'_blank','noopener,noreferrer');notify('WhatsApp draft opened. Review it before sending.')});
-  function exportRows(){return [...quote].map(([key,qty])=>{const r=RAW.find(x=>(getSku(x)||'')===key);return r?[getName(r),key,qty,getPrice(r),getPrice(r)*qty,getStock(r)]:null}).filter(Boolean)}
-  function download(content,type,filename){const url=URL.createObjectURL(new Blob([content],{type}));const a=document.createElement('a');a.href=url;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500)}
-  document.querySelectorAll('[data-export]').forEach(button=>button.addEventListener('click',()=>{if(!quote.size){notify('Add products before exporting a quote.');return}const rows=exportRows(),type=button.dataset.export,headers=['Product','SKU','Quantity','Unit price (INR)','Line total (INR)','Stock'];if(type==='csv'){const csv=[headers,...rows].map(row=>row.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n');download('\uFEFF'+csv,'text/csv;charset=utf-8','rojyomart-quote.csv')}else if(type==='excel'){const escape=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');const table='<html><head><meta charset="utf-8"></head><body><table border="1">'+[headers,...rows].map(row=>'<tr>'+row.map(v=>'<td>'+escape(v)+'</td>').join('')+'</tr>').join('')+'</table><p>Minimum order value: INR 5,000.</p></body></html>';download(table,'application/vnd.ms-excel','rojyomart-quote.xls')}else{if(!window.jspdf){notify('PDF export unavailable. Try CSV instead.');return}const pdf=new window.jspdf.jsPDF();pdf.setFontSize(17);pdf.text('RojyoMart - B2B Quote',15,20);pdf.setFontSize(10);let y=32;rows.forEach(([name,sku,qty,price,total])=>{const line=`${name} | ${sku} | Qty ${qty} | Rs ${fmt(price)} each | Rs ${fmt(total)}`;pdf.text(line.slice(0,100),15,y);y+=8;if(y>270){pdf.addPage();y=20}});let subtotal=rows.reduce((s,r)=>s+num(r[4]),0);pdf.text(`Subtotal: Rs ${fmt(subtotal)} | MOQ: Rs 5,000`,15,y+8);pdf.save('rojyomart-quote.pdf')}notify(`${type.toUpperCase()} quote downloaded.`)}));
-  function info(title,copy){$('#info-title').textContent=title;$('#info-copy').textContent=copy;$('#info-overlay').hidden=false;$('#info-close').focus()}
-  $('#policy-link').addEventListener('click',()=>info('Policy information','Please confirm current wholesale terms, dispatch timelines and return conditions with RojyoMart before placing a bulk order.'));$('#contact-link').addEventListener('click',()=>info('Contact RojyoMart','Use the WhatsApp quote form to send your product list and buyer details to the RojyoMart team.'));$('#info-close').addEventListener('click',()=>$('#info-overlay').hidden=true);$('#info-overlay').addEventListener('click',e=>{if(e.target.id==='info-overlay')e.currentTarget.hidden=true});
-  if(window.lucide)lucide.createIcons();setQuote(false);loadOffer();syncNow();setInterval(loadOffer,300000);setInterval(syncNow,60000);
-})();
-</script>
- 
-</body></html>
+<!doctype html><html lang="en-IN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#102b4e"><meta name="description" content="RojyoMart B2B wholesale catalog."><title>Home | RojyoMart</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"><script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js"></script><script src="https://unpkg.com/lucide@0.577.0/dist/umd/lucide.min.js"></script><link rel="stylesheet" href="styles.css"></head><body data-page="home">
+<div class="topline"><b>ROJYOMART B2B</b> Wholesale buying made simpler · Minimum order value ₹5,000</div>
+<header class="site-header"><div class="wrap"><div class="headrow">
+<a class="brand" href="index.html"><span class="brandmark"><i data-lucide="shopping-bag"></i></span><span><strong>RojyoMart</strong><small>B2B WHOLESALE CATALOG</small></span></a>
+<label class="searchbar"><i data-lucide="search"></i><input id="search" type="search" placeholder="Search products, SKU or category…" aria-label="Search products"></label>
+<div class="head-actions"><button class="btn btn-outline" id="sync"><i data-lucide="refresh-cw"></i> Sync Now</button><a class="btn btn-primary" href="quote.html">My Quote <span class="count" id="quote-count">0</span></a></div>
+</div></div><div class="navrow"><div class="wrap navlinks">
+<a href="index.html" class="active">Home</a><a href="catalog.html" class="">Catalog</a><a href="how-to-order.html" class="">How to Order</a><a href="quote.html" class="">My Quote</a>
+<span class="nav-status"><span class="dot" id="sync-dot"></span><span id="sync-status">Connecting…</span></span>
+</div></div></header>
+<main class="wrap">
+<section class="hero" aria-label="RojyoMart wholesale hero banner">
+<img src="assets/rojyomart-hero-banner.png" alt="RojyoMart home and kitchen wholesale products banner">
+<div class="hero-copy"><div class="eyebrow">ROJYOMART B2B WHOLESALE</div><h1>Wholesale Products.<br>Better Business.</h1><p>Explore Home, Kitchen and Lifestyle essentials. Get business-friendly rates and prepare your bulk quote in minutes.</p><a class="btn btn-primary" href="catalog.html">Explore Catalog <i data-lucide="arrow-right"></i></a></div>
+</section>
+<section class="trust" aria-label="B2B benefits">
+<div class="trust-item"><span class="trust-icon"><i data-lucide="layers"></i></span><span><strong>Bulk & B2B Pricing</strong><small>Special rates for business</small></span></div>
+<div class="trust-item"><span class="trust-icon"><i data-lucide="shopping-cart"></i></span><span><strong>MOQ ₹5,000</strong><small>Minimum order value</small></span></div>
+<div class="trust-item"><span class="trust-icon"><i data-lucide="package-check"></i></span><span><strong>Live Stock</strong><small>Catalog auto sync</small></span></div>
+<div class="trust-item"><span class="trust-icon"><i data-lucide="message-circle"></i></span><span><strong>Quick Quote</strong><small>Enquire on WhatsApp</small></span></div>
+<div class="trust-item"><span class="trust-icon"><i data-lucide="file-spreadsheet"></i></span><span><strong>Export Quote</strong><small>Excel, CSV & PDF</small></span></div>
+</section>
+<section class="offer-showcase home-offer-showcase" aria-label="Live B2B discounts">
+ <div class="eyebrow">SAVE MORE ON BULK ORDERS</div><h2>Live B2B Discounts</h2>
+ <p class="offer-intro">Current order-value slabs from the RojyoMart offer feed. Eligible savings are estimated in My Quote; final terms are confirmed by our team.</p>
+ <div id="home-offers" class="offer-cards"><article class="offer-card"><strong>Loading current offers…</strong><p>Fetching latest discount slabs.</p></article></div>
+ <a class="btn btn-primary" href="offers.html" style="margin-top:14px">View All Offers <i data-lucide="arrow-right"></i></a>
+</section>
+<section><div class="section-head"><div><div class="eyebrow">SHOP BY CATEGORY</div><h2>Explore Categories</h2></div><a class="btn btn-outline" href="catalog.html">View All <i data-lucide="arrow-right"></i></a></div><div id="home-categories" class="categories"><div class="category-card">Loading categories…</div></div></section>
+<section><div class="section-head"><div><div class="eyebrow">HANDPICKED FOR BUSINESS</div><h2>Popular Products</h2><p>Quick access to products from the live catalog.</p></div><a class="btn btn-outline" href="catalog.html">View Full Catalog <i data-lucide="arrow-right"></i></a></div><div id="featured-grid" class="grid"></div></section>
+<section class="info-band"><div><h3>Ready to place a bulk enquiry?</h3><p>Add products to your quote, enter your business details and send the request directly to the RojyoMart team on WhatsApp. The team will confirm final stock, shipping and applicable rates.</p><a class="btn btn-primary" href="catalog.html" style="margin-top:13px">Start Shopping <i data-lucide="arrow-right"></i></a></div><div class="info-points"><span><i data-lucide="check-circle"></i> MOQ ₹5,000</span><span><i data-lucide="check-circle"></i> Live product sync</span><span><i data-lucide="check-circle"></i> Quote export</span><span><i data-lucide="check-circle"></i> WhatsApp enquiry</span></div></section>
+</main>
+<nav class="mobile-nav" aria-label="Mobile pages">
+<a href="index.html"><i data-lucide="house"></i>Home</a>
+<a href="catalog.html"><i data-lucide="layout-grid"></i>Catalog</a>
+<a href="offers.html"><i data-lucide="badge-percent"></i>Offers</a><a href="how-to-order.html"><i data-lucide="clipboard-list"></i>How to Order</a>
+<a href="quote.html"><i data-lucide="file-text"></i>My Quote <span id="mobile-count">0</span></a>
+</nav>
+<footer><div class="wrap footer-inner"><strong>RojyoMart · B2B Wholesale Catalog</strong><span>Buy Smart. Sell Fast. Earn More.</span><nav class="footer-links"><a href="index.html">Home</a><a href="catalog.html">Catalog</a><a href="how-to-order.html">How to Order</a><a href="quote.html">My Quote</a></nav></div></footer>
+<div id="drawer-shade" class="drawer-shade" hidden></div>
+<aside id="quote-drawer" class="drawer" aria-label="Quote summary" aria-hidden="true">
+<div class="drawer-head"><div><small>YOUR SELECTION</small><h2>My Quote</h2></div><button class="iconbtn" id="close-quote" aria-label="Close quote"><i data-lucide="x"></i></button></div>
+<div class="drawer-body"><div id="quote-empty" class="quote-empty">Your quote is empty.<br>Add products from the catalog to get started.</div><div id="quote-items"></div>
+<div class="summary"><div class="summary-line"><span>Quote subtotal</span><strong id="subtotal">₹0</strong></div>
+<div class="summary-line estimate-line"><span>Eligible discount (estimate)</span><strong id="estimate-discount">₹0</strong></div>
+<div class="summary-line estimate-payable"><span>Estimated amount</span><strong id="estimate-payable">₹0</strong></div>
+<p class="estimate-note" id="estimate-note">Discount eligibility will appear after offers load.</p><p class="moq">Minimum order value: ₹5,000</p><p class="moq-status" id="moq-status">Add products to see MOQ progress.</p><div class="offer-progress" id="offer-progress">Current offers will appear here.</div></div>
+<form id="buyer-form" class="buyer-form"><h3>Buyer Details</h3>
+<div class="field"><label for="buyer-name">Name</label><input id="buyer-name" autocomplete="name" required></div>
+<div class="field"><label for="buyer-phone">Phone</label><input id="buyer-phone" type="tel" autocomplete="tel" inputmode="tel" pattern="[0-9+ ()-]{8,18}" required></div>
+<div class="field"><label for="buyer-business">Business / Firm Name</label><input id="buyer-business" autocomplete="organization" required></div>
+<button class="whatsapp" type="submit"><i data-lucide="message-circle"></i> Send Quote on WhatsApp</button></form>
+<div class="export-row"><button data-export="excel">Export Excel</button><button data-export="csv">Export CSV</button><button data-export="pdf">Export PDF</button></div>
+<p class="hint">WhatsApp opens a prepared draft. Review before sending. Final prices, shipping and stock are subject to confirmation.</p>
+</div></aside><div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="site.js"></script></body></html>

@@ -1,0 +1,41 @@
+<!doctype html><html lang="en-IN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#102b4e"><meta name="description" content="RojyoMart B2B wholesale catalog."><title>Catalog | RojyoMart</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"><script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js"></script><script src="https://unpkg.com/lucide@0.577.0/dist/umd/lucide.min.js"></script><link rel="stylesheet" href="styles.css"></head><body data-page="catalog">
+<div class="topline"><b>ROJYOMART B2B</b> Wholesale buying made simpler · Minimum order value ₹5,000</div>
+<header class="site-header"><div class="wrap"><div class="headrow">
+<a class="brand" href="index.html"><span class="brandmark"><i data-lucide="shopping-bag"></i></span><span><strong>RojyoMart</strong><small>B2B WHOLESALE CATALOG</small></span></a>
+<label class="searchbar"><i data-lucide="search"></i><input id="search" type="search" placeholder="Search products, SKU or category…" aria-label="Search products"></label>
+<div class="head-actions"><button class="btn btn-outline" id="sync"><i data-lucide="refresh-cw"></i> Sync Now</button><a class="btn btn-primary" href="quote.html">My Quote <span class="count" id="quote-count">0</span></a></div>
+</div></div><div class="navrow"><div class="wrap navlinks">
+<a href="index.html" class="">Home</a><a href="catalog.html" class="active">Catalog</a><a href="how-to-order.html" class="">How to Order</a><a href="quote.html" class="">My Quote</a>
+<span class="nav-status"><span class="dot" id="sync-dot"></span><span id="sync-status">Connecting…</span></span>
+</div></div></header>
+<main class="wrap">
+<section class="page-title"><div class="eyebrow">ROJYOMART B2B</div><h1>Wholesale Product Catalog</h1><p>Search, filter and add products to your bulk quotation.</p></section>
+<div class="tools"><div id="categories" class="chips"><button class="chip active" data-category="all">All Products</button></div><div class="tool-actions"><button id="filter-toggle"><i data-lucide="sliders-horizontal"></i> Filters</button><select id="sort" aria-label="Sort products"><option value="featured">Featured</option><option value="name">Name A–Z</option><option value="reverse">Name Z–A</option><option value="price-low">Price: Low to High</option><option value="price-high">Price: High to Low</option></select></div></div>
+<div class="filters" id="filters" hidden><label class="checkline"><input type="checkbox" id="stock-only"> In-stock only</label><div><label for="min-price">Minimum price (₹)</label><input id="min-price" type="number" min="0" placeholder="Min"></div><div><label for="max-price">Maximum price (₹)</label><input id="max-price" type="number" min="0" placeholder="Max"></div><button class="btn btn-outline" id="clear-filters">Clear filters</button></div>
+<div class="section-head"><div><h2>All Products</h2><p>Wholesale prices and availability are synced from the live catalog.</p></div><span id="result-count">Loading…</span></div>
+<div id="product-grid" class="grid"></div><div class="empty" id="empty-state" hidden>No products match your search. Try another keyword or clear filters.</div>
+</main>
+<nav class="mobile-nav" aria-label="Mobile pages">
+<a href="index.html"><i data-lucide="house"></i>Home</a>
+<a href="catalog.html"><i data-lucide="layout-grid"></i>Catalog</a>
+<a href="offers.html"><i data-lucide="badge-percent"></i>Offers</a><a href="how-to-order.html"><i data-lucide="clipboard-list"></i>How to Order</a>
+<a href="quote.html"><i data-lucide="file-text"></i>My Quote <span id="mobile-count">0</span></a>
+</nav>
+<footer><div class="wrap footer-inner"><strong>RojyoMart · B2B Wholesale Catalog</strong><span>Buy Smart. Sell Fast. Earn More.</span><nav class="footer-links"><a href="index.html">Home</a><a href="catalog.html">Catalog</a><a href="how-to-order.html">How to Order</a><a href="quote.html">My Quote</a></nav></div></footer>
+<div id="drawer-shade" class="drawer-shade" hidden></div>
+<aside id="quote-drawer" class="drawer" aria-label="Quote summary" aria-hidden="true">
+<div class="drawer-head"><div><small>YOUR SELECTION</small><h2>My Quote</h2></div><button class="iconbtn" id="close-quote" aria-label="Close quote"><i data-lucide="x"></i></button></div>
+<div class="drawer-body"><div id="quote-empty" class="quote-empty">Your quote is empty.<br>Add products from the catalog to get started.</div><div id="quote-items"></div>
+<div class="summary"><div class="summary-line"><span>Quote subtotal</span><strong id="subtotal">₹0</strong></div>
+<div class="summary-line estimate-line"><span>Eligible discount (estimate)</span><strong id="estimate-discount">₹0</strong></div>
+<div class="summary-line estimate-payable"><span>Estimated amount</span><strong id="estimate-payable">₹0</strong></div>
+<p class="estimate-note" id="estimate-note">Discount eligibility will appear after offers load.</p><p class="moq">Minimum order value: ₹5,000</p><p class="moq-status" id="moq-status">Add products to see MOQ progress.</p><div class="offer-progress" id="offer-progress">Current offers will appear here.</div></div>
+<form id="buyer-form" class="buyer-form"><h3>Buyer Details</h3>
+<div class="field"><label for="buyer-name">Name</label><input id="buyer-name" autocomplete="name" required></div>
+<div class="field"><label for="buyer-phone">Phone</label><input id="buyer-phone" type="tel" autocomplete="tel" inputmode="tel" pattern="[0-9+ ()-]{8,18}" required></div>
+<div class="field"><label for="buyer-business">Business / Firm Name</label><input id="buyer-business" autocomplete="organization" required></div>
+<button class="whatsapp" type="submit"><i data-lucide="message-circle"></i> Send Quote on WhatsApp</button></form>
+<div class="export-row"><button data-export="excel">Export Excel</button><button data-export="csv">Export CSV</button><button data-export="pdf">Export PDF</button></div>
+<p class="hint">WhatsApp opens a prepared draft. Review before sending. Final prices, shipping and stock are subject to confirmation.</p>
+</div></aside><div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="site.js"></script></body></html>
