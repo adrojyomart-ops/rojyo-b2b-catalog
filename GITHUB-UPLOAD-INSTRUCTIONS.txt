@@ -1,0 +1,36 @@
+ROJYOMART B2B WEBSITE UPGRADE — MANUAL GITHUB UPLOAD
+
+1. Download and extract this ZIP.
+2. Open the extracted folder `rojyo-b2b-catalog-main`.
+3. In GitHub, open repository `adrojyomart-ops/rojyo-b2b-catalog`, branch `main`.
+4. Upload the changed files/folders from this package, preserving the same paths. Choose 'Replace' when GitHub asks about existing files:
+   - index.html
+   - catalog.html
+   - quote.html
+   - offers.html
+   - how-to-order.html
+   - site.js
+   - styles.css
+   - README.txt
+   - assets/rojyomart-b2b-brand.webp
+   - assets/rojyomart-b2b-logo.png
+   - assets/favicon-rojyo.png
+   - site-config.json
+   - thank-you.html
+   - Any other HTML file in this package that contains the updated header/favicon/footer markup.
+5. Do NOT delete or replace the `products/`, `categories/`, `sitemap.xml`, `robots.txt`, or `.github/workflows/` folders/files unless GitHub shows they are changed in this package. They are included here as baseline copies for a complete archive.
+6. Commit to `main`. Wait for GitHub Pages deployment to finish.
+7. Test:
+   - Homepage slider auto-advances and arrows/dots work.
+   - Product list and 60-second Google Sheets sync work.
+   - My Quote quantities, discount estimate, exports and WhatsApp quote still work.
+   - WhatsApp opens in a new tab; the site shows `thank-you.html`.
+   - Thank You page says order is not confirmed until the team confirms it.
+   - Favicon and compact logo display on desktop/mobile.
+
+MOQ and homepage hero banner changes are read from your Google Sheet through the limited Apps Script bridge. Follow `GOOGLE-SHEET-SETUP.txt` to configure and deploy it. `site-config.json` stores the bridge URL and fallback settings.
+
+Do not upload personal or private settings into the public GitHub repository. Social profile links can be added in site-config.json only if intended to be public.
+
+8. Before testing sheet-driven settings, complete `GOOGLE-SHEET-SETUP.txt` exactly. The website reads Settings range A3:B30 and PromoBanners headers A:H.
+\n9. Deploy the Apps Script bridge from `GOOGLE_SHEETS_CONTROL_API.gs` and set its /exec URL in `site-config.json` before testing sheet-driven settings.\n

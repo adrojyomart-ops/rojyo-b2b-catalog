@@ -1,0 +1,80 @@
+ROJYOMART B2B — GOOGLE SHEETS CONTROL PANEL
+===========================================
+
+MOQ and homepage hero banners are controlled from your existing Google Sheet:
+https://docs.google.com/spreadsheets/d/1Ru91hH4ZeeTpmpIL-cxDz2_e6fcwzIS5qVw_lkW6iN4/edit
+
+SECURITY
+--------
+Do NOT make the whole spreadsheet public just so the website can read settings.
+The Apps Script bridge below exposes only:
+- Settings!A3:B30
+- PromoBanners rows where Side=hero
+
+After the bridge is deployed and tested, change spreadsheet sharing back to Restricted.
+The bridge runs as the spreadsheet owner and returns only those configuration rows.
+
+1) SETTINGS TAB
+---------------
+Keep the existing A1:B1 Offer Text row unchanged. Add:
+
+A3: Setting             B3: Value
+A4: MOQ_ENABLED         B4: TRUE
+A5: MOQ_AMOUNT          B5: 5000
+A6: PROMO_START         B6: [blank or YYYY-MM-DD]
+A7: PROMO_END           B7: [blank or YYYY-MM-DD]
+A8: PROMO_MOQ_ENABLED   B8: [optional TRUE/FALSE]
+A9: PROMO_MOQ_AMOUNT    B9: [optional amount]
+
+Rules:
+- Outside the promo window, MOQ_ENABLED and MOQ_AMOUNT apply.
+- During the promo window, PROMO_MOQ_ENABLED / PROMO_MOQ_AMOUNT override the standard settings if filled.
+- Example: standard MOQ TRUE / ₹5,000; promo dates 2026-12-20 to 2026-12-31; PROMO_MOQ_ENABLED FALSE. MOQ is disabled only during that window and automatically returns to ₹5,000 afterwards.
+- For a permanent change, update MOQ_AMOUNT and leave PROMO_START and PROMO_END blank.
+- Enter dates as plain text YYYY-MM-DD.
+
+2) PROMOBANNERS TAB
+-------------------
+Keep existing columns A:D and existing left/right records. Add headers:
+
+A1 Side | B1 ImageURL | C1 Message | D1 Link | E1 Title | F1 ButtonText | G1 Active | H1 SortOrder
+
+Add homepage hero banners in new rows (row 6 onward), one banner per row:
+- Side = hero
+- ImageURL = publicly accessible HTTPS image URL, or a website asset path such as assets/banner.webp
+- Message = short description
+- Link = destination such as catalog.html or a full HTTPS URL
+- Title = banner heading
+- ButtonText = CTA label
+- Active = TRUE to display; FALSE to hide
+- SortOrder = 1, 2, 3... (lower numbers display first)
+
+Example:
+hero | https://example.com/banner.webp | Wholesale deals for retailers | catalog.html | Buy Smart. Sell Fast. | Explore Catalog | TRUE | 1
+
+Only Side=hero records are sent to the website. Existing left/right rows are retained.
+
+3) DEPLOY THE PRIVATE-DATA-SAFE APPS SCRIPT BRIDGE
+--------------------------------------------------
+1. Open the spreadsheet, then Extensions > Apps Script.
+2. Create a new standalone Apps Script project (recommended) at script.google.com, so it does not overwrite your existing Inventory script.
+3. Replace the editor contents with the code from GOOGLE_SHEETS_CONTROL_API.gs in this ZIP.
+4. Save the project.
+5. Deploy > New deployment > Select type: Web app.
+6. Execute as: Me.
+7. Who has access: Anyone.
+8. The user has supplied a Web App URL ending in /exec. Confirm it belongs to this bridge deployment; if not, deploy this bridge and replace the URL in site-config.json.
+9. In the website repository, open site-config.json and set:
+   "sheetsConfigApi": "PASTE_YOUR_WEB_APP_EXEC_URL_HERE"
+10. The supplied Web App URL has already been inserted into site-config.json. Upload the updated site-config.json and the other changed website files from this ZIP to GitHub, then commit to main.
+11. Once tested, set the spreadsheet's general access to Restricted. Do not disable the Apps Script web app access; it needs to be callable by website visitors.
+
+The web app URL is public, but its code returns only the two limited configuration datasets listed above. Do not add customer, stock ledger, inventory history or other private fields to the API response.
+
+4) TEST
+-------
+- Open the website in an incognito/private browser window.
+- Change MOQ_AMOUNT in Settings and reload; the MOQ should update.
+- Add a Side=hero row with Active=TRUE and reload; it should appear in the homepage slider.
+- Set Active=FALSE to hide a banner.
+- If the bridge is unavailable, site-config.json fallback settings are used.

@@ -37,3 +37,20 @@ ESTIMATED DISCOUNT UPDATE:
 - Only offer feed lines with a clear qualifying amount and explicit % off / Rs off are calculated.
 - Shipping, GST and final commercial approval are not included; final offer remains subject to confirmation.
 - Homepage now includes a live B2B discount showcase linked to the same offer feed.
+
+
+## RojyoMart B2B upgrade notes (December 2026)
+
+### What changed
+- Added the supplied RojyoMart B2B artwork as a compact header logo and created a favicon.
+- Added a responsive homepage banner slider. The first slide uses the existing hero artwork; the second uses the supplied B2B brand creative.
+- Added Google Sheets-driven MOQ and homepage hero banner settings using the existing Settings and PromoBanners tabs. `site-config.json` remains as fallback.
+- Added a Thank You page for WhatsApp quote handoff. It clearly states that opening WhatsApp does not confirm an order.
+- Added optional footer social links. They remain hidden until valid profile URLs are added.
+- Preserved existing catalog data, product/category pages, Google Sheets catalog endpoint, offer endpoint, quote storage, and SEO workflow.
+
+### Admin settings
+MOQ and homepage hero banners are controlled from the existing Google Sheet tabs `Settings` and `PromoBanners`. Follow `GOOGLE-SHEET-SETUP.txt` for exact cell layout. The website reads `Settings!A3:B30` and hero rows from `PromoBanners` through the limited Apps Script bridge in `GOOGLE_SHEETS_CONTROL_API.gs`. Optional promo-specific MOQ overrides can be set with `PROMO_MOQ_ENABLED` and `PROMO_MOQ_AMOUNT`. `site-config.json` stores the bridge URL and fallback values. Footer social links can still be added to `site-config.json` using full HTTPS URLs.
+
+### Important deployment note
+The website is still a WhatsApp enquiry flow, not a payment gateway or confirmed-order checkout. The Thank You page is intentionally worded to avoid falsely confirming an order. Legal pages were not fabricated because verified business contact details and approved return/refund terms were not supplied.

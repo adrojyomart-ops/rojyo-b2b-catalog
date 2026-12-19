@@ -1,0 +1,31 @@
+{
+  "minimumOrderValue": 5000,
+  "minimumOrderEnabled": true,
+  "promoStart": "",
+  "promoEnd": "",
+  "banners": [
+    {
+      "image": "assets/rojyomart-hero-banner.png",
+      "alt": "RojyoMart B2B wholesale catalog",
+      "title": "Wholesale Products. Better Business.",
+      "description": "Explore Home, Kitchen and Lifestyle essentials. Get business-friendly rates and prepare your bulk quote in minutes.",
+      "buttonText": "Explore Catalog",
+      "buttonUrl": "catalog.html"
+    },
+    {
+      "image": "assets/rojyomart-b2b-brand.webp",
+      "alt": "RojyoMart B2B Buy Smart Sell Fast Earn More",
+      "title": "Buy Smart. Sell Fast. Earn More.",
+      "description": "Discover business-friendly wholesale buying with RojyoMart B2B.",
+      "buttonText": "Browse B2B Catalog",
+      "buttonUrl": "catalog.html"
+    }
+  ],
+  "socialLinks": {
+    "facebook": "",
+    "instagram": "",
+    "youtube": "",
+    "whatsapp": ""
+  },
+  "sheetsConfigApi": "https://script.google.com/macros/s/AKfycbxkTHXOzqHKbavwDcrTnMk6Fk94QcfQDOKVDDa5B-1YfPAhtDHF2kmg2z1JuQLeuvs/exec"
+}

@@ -63,3 +63,16 @@ footer{border-top:1px solid var(--line);padding:20px 0;color:#66768b;font-size:1
 .estimate-note{font-size:9px;line-height:1.45;color:#68788e;margin:7px 0 0}
 .home-offer-showcase{margin-top:22px}
 .field textarea{box-sizing:border-box}
+
+/* RojyoMart B2B brand and banner slider */
+.brand-logo{min-width:170px;display:flex;align-items:center}
+.brand-logo img{display:block;width:176px;max-height:62px;object-fit:contain;object-position:left center}
+.hero{position:relative}
+.hero-controls{position:absolute;z-index:4;right:18px;bottom:16px;display:flex;align-items:center;gap:10px}
+.hero-controls>button{width:32px;height:32px;border:1px solid #ffffff88;border-radius:50%;background:#102b4ecc;color:#fff;font-size:22px;line-height:1;cursor:pointer}
+.hero-dots{display:flex;gap:6px}
+.hero-dots button{width:8px;height:8px;padding:0;border:0;border-radius:50%;background:#ffffff80;cursor:pointer}
+.hero-dots button.active{background:#fff;transform:scale(1.25)}
+.footer-social{display:flex;gap:12px;flex-wrap:wrap;margin-top:9px}
+.footer-social a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:720px){.brand-logo{min-width:0}.brand-logo img{width:142px;max-height:50px}.hero-controls{right:12px;bottom:12px}}
